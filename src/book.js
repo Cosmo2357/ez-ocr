@@ -129,7 +129,7 @@ function ordinal(n) {
 const I_VERBS =
   "look|remember|was|have|had|am|think|thought|know|knew|can|could|would|will|just|never|did|got|went|said|saw|felt|feel|love|need|want|guess|mean|do|don’t|didn’t";
 
-export function cleanLine(t, lang = "eng") {
+function cleanLine(t, lang = "eng") {
   if (!lang.includes("eng")) return t;
   return t
     // superscript ordinals (4th, 3rd …) come out of OCR as digits plus junk
