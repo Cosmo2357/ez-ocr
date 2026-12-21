@@ -13,14 +13,14 @@
   "license": "ISC",
   "type": "module",
   "devDependencies": {
-    "@tauri-apps/cli": "^2.13.0",
+    "@tauri-apps/cli": "^2.13.1",
     "vite": "^6.4.3"
   },
   "dependencies": {
     "@tauri-apps/api": "^2.13.0",
     "@tauri-apps/plugin-process": "^2.4.0",
     "@tauri-apps/plugin-updater": "^2.14.1",
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "pdf-lib": "^1.17.1",
     "tesseract.js": "^6.0.1"
   },
